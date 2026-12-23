@@ -228,8 +228,9 @@ This paper is the third in a series:
   institution = {Market Microstructure Research Lab},
   year        = {2026},
   type        = {Working Paper},
-  note        = {Revised May 2026},
-  url         = {https://mmrls.com}
+  note        = {Revised May 2026. SSRN 6942459},
+  doi         = {10.2139/ssrn.6942459},
+  url         = {https://doi.org/10.2139/ssrn.6942459}
 }
 ```
 
